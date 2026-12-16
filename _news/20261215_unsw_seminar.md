@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-:earth_asia: Giving the [ICRR seminar](https://www.eventbrite.com.au/e/icrr-seminar-dr-vitus-benson-tickets-2006047631467) at UNSW Sydney: _Beyond hazard forecasts: AI for early warning of complex climate risks_.
+:earth_asia: Honoured to be presenting in the [ICRR seminar](https://www.eventbrite.com.au/e/icrr-seminar-dr-vitus-benson-tickets-2006047631467) at UNSW Sydney: _Beyond hazard forecasts: AI for early warning of complex climate risks_.
